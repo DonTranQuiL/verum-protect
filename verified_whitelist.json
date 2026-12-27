@@ -2018,6 +2018,25 @@
       "last_checked": "2026-09-26T18:04:58Z"
     },
     {
+      "name": "ieinstal.exe",
+      "sha256": "cceb30f72d61676dc80c8e78f7aa55432052567023efafed6f2e1e9023dbc5aa",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-27T14:42:22Z",
+      "last_checked": "2026-12-27T14:42:22Z",
+      "hybrid_analysis": {
+        "verdict": "no specific threat"
+      }
+    },
+    {
       "name": "iexplore.exe",
       "sha256": "d0643c90dc52eab58f45348b62882dffecd278d2c0e0ecf8dc038b186f22f94e",
       "sources": [
@@ -3529,6 +3548,25 @@
       "last_checked": "2026-09-26T21:57:36Z"
     },
     {
+      "name": "qwindows.dll",
+      "sha256": "585c2c75b91bb4cb0bff184e526ecb223eac11fd51e7c1f1b04016de17597d27",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-27T14:41:58Z",
+      "last_checked": "2026-12-27T14:41:58Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "rainmeter.exe",
       "sha256": "802a3ba088ec8c59b4f645cd317b7a755986c9c5a1f86c67bce5efbc77e97b47",
       "sources": [
@@ -4169,6 +4207,25 @@
       },
       "first_verified": "2026-09-28T08:33:48Z",
       "last_checked": "2026-09-28T08:33:48Z"
+    },
+    {
+      "name": "swissarmyshim.dll",
+      "sha256": "596d04c39c9f1b577bfbce73652ff8039c7ff1f1c8d8b6c9edc021a4cb650f63",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 63
+      },
+      "first_verified": "2026-12-27T14:41:37Z",
+      "last_checked": "2026-12-27T14:41:37Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
     },
     {
       "name": "syntpenh.exe",
