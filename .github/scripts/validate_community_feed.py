@@ -3,7 +3,7 @@
 AEGIS Community Intelligence Security Gate.
 
 Designed for:
-    DonTranQuiL-Threat-Feed
+    DonTranQuiL/verum-protect
 
 Security model:
 
@@ -161,7 +161,7 @@ REVIEW_DISPOSITIONS = {
     "hard_reject",
 }
 
-# Names the gate permanently drops (Sentinel / AEGIS internal, etc.).
+# Names the gate permanently drops (Verum Protect / AEGIS internal, etc.).
 # They never enter production feeds, pending candidates or needs_review.
 IGNORED_NAMES = {
     "aegis-ransomware-guard",
@@ -2726,7 +2726,7 @@ def changed_additions(
 # HTTP (hash-only GET/POST, JSON answer)
 # ============================================================
 
-USER_AGENT = "AEGIS-Threat-Feed-Security-Gate"
+USER_AGENT = "AEGIS-Verum-Protect-Security-Gate"
 
 
 def http_json(
@@ -5696,7 +5696,7 @@ def phase_validate(
 # ============================================================
 # STAGING INBOX MODE
 #
-# A staging PR (Sentinel upload, draft, never merged) is only a
+# A staging PR (Verum Protect upload, draft, never merged) is only a
 # data inbox: the promotion job judges each of its lines on its
 # own and routes it to the promotion PR (passed every check),
 # pending/needs_review.txt (rejected / not verified yet) or drops
@@ -5721,7 +5721,7 @@ def staging_structural_errors(
 
     NOT structural (handled by the promotion job):
       - whole-feed checks of the staging head (errors[:feed_check_errors]):
-        the head is an old copy of main plus Sentinel's lines and is
+        the head is an old copy of main plus Verum Protect's lines and is
         never merged; the promotion rebuilds the feed from the
         current main, re-checks the COMPLETE result and demotes a
         line that breaks it to needs_review (or fails loudly);
@@ -5981,7 +5981,7 @@ def evaluate_entry(
             status="ignored",
             reasons=[
                 f"ignored permanently "
-                f"({ignored!r} is an AEGIS / Sentinel "
+                f"({ignored!r} is an AEGIS / Verum Protect "
                 "internal name and is never accepted)"
             ],
         )

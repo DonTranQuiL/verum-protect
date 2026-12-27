@@ -139,7 +139,7 @@ jobs:
             number="$INPUT_PR"
           fi
 
-          # Staging inbox mode (Sentinel upload): only for an OPEN
+          # Staging inbox mode (Verum Protect upload): only for an OPEN
           # DRAFT PR from this repository on an aegis-community-staging*
           # branch, read live from the API (a re-run replays the old
           # event payload). The PR is never merged; every line is
@@ -427,7 +427,7 @@ jobs:
   # Verified promotion (auto-split) for the staging inbox.
   #
   # A staging PR (branch aegis-community-staging*, pushed by the
-  # Sentinel worker) is never merged. After its gate run, this job
+  # Verum Protect worker) is never merged. After its gate run, this job
   # takes ONLY the lines that passed every check, writes them onto a
   # fresh copy of main (branch aegis-verified-promotion, with proof
   # entries in verified_whitelist.json) and opens / updates the

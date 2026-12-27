@@ -1,7 +1,7 @@
-# DonTranQuiL-Threat-Feed
+# verum-protect
 
 Shared threat feed configuration for DonTranQuiL projects.
-This is a part of DonTranQuiL Sentinel - Virus/malware protection. 
+This is a part of Verum Protect (formerly DonTranQuiL Sentinel) - Virus/malware protection. 
 
 ## Files
 
@@ -32,7 +32,7 @@ This is a part of DonTranQuiL Sentinel - Virus/malware protection.
 
 ## How community entries reach main
 
-1. The Sentinel worker opens a new draft staging PR per upload on a timestamped branch
+1. The Verum Protect worker opens a new draft staging PR per upload on a timestamped branch
    (`aegis-community-staging-<timestamp>`). That PR is an inbox: it is never merged.
 2. The **AEGIS Threat Feed Security Gate** checks every new line (structure, protected names,
    CIRCL hashlookup, VirusTotal, MalwareBazaar, and MetaDefender / Hybrid Analysis if configured;
@@ -42,7 +42,7 @@ This is a part of DonTranQuiL Sentinel - Virus/malware protection.
    opens or updates the PR "AEGIS verified promotion". Rejected and not-yet-verifiable lines are
    recorded in `pending/needs_review.txt` (human review queue, never auto-trusted) in the same PR,
    and listed with their reasons in a comment on the staging PR. Names in `IGNORED_NAMES`
-   (e.g. Sentinel's own `aegis-ransomware-guard`) are dropped forever.
+   (e.g. Verum Protect's own `aegis-ransomware-guard`) are dropped forever.
 4. The gate runs again on the promotion PR (cached answers, few or no new lookups). When that
    check (and every other check on the head commit) is green, the **AEGIS promotion auto-merge**
    job squash-merges it into main. Nothing else is merged automatically.
