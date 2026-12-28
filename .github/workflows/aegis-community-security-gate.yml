@@ -474,9 +474,16 @@ jobs:
       actions: write         # fallback: dispatch the security gate
 
     # One promotion at a time; never cancelled half-way.
+    # queue: max keeps EVERY waiting promotion queued (up to 100)
+    # instead of the default of one pending job, where a third
+    # upload arriving within seconds cancelled the waiting one
+    # ("Canceling since a higher priority waiting request ...").
+    # Each queued promotion then runs after the previous one and
+    # carries over the lines already waiting in the open promotion PR.
     concurrency:
       group: aegis-verified-promotion
       cancel-in-progress: false
+      queue: max
 
     env:
       PROMOTION_BRANCH: aegis-verified-promotion
