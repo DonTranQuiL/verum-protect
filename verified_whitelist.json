@@ -2856,6 +2856,44 @@
       "last_checked": "2026-09-26T18:05:30Z"
     },
     {
+      "name": "mpclient.dll",
+      "sha256": "113b9c781b34354149f24027e8815af1102d1700cba53ecef57d221650c1c928",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-28T11:22:25Z",
+      "last_checked": "2026-12-28T11:22:25Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "mpclient.dll",
+      "sha256": "94c025d51a74e961e30b4bc3d0ca4799e268f5150fcfdba371701036d621c2f9",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-28T11:22:48Z",
+      "last_checked": "2026-12-28T11:22:48Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "mpcmdrun.exe",
       "sha256": "540bb6e0b6596cdc636cfb83aca6c462282a5770d6b3044cc49ef06414f1d5fb",
       "sources": [
