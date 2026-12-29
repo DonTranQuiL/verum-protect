@@ -5,3 +5,4 @@ opera.exe
 imfbigupgrade.exe
 exodus.exe
 dojsup57u5
+v9-live-block-verify.example.invalid
