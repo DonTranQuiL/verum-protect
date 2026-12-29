@@ -2351,6 +2351,25 @@
       }
     },
     {
+      "name": "issetup.dll",
+      "sha256": "85f3f318619493e3a2e1bcdf52dadf3d08a8d6caa6932d2587d9e1c474c70426",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-29T14:15:23Z",
+      "last_checked": "2026-12-29T14:15:23Z",
+      "hybrid_analysis": {
+        "verdict": "no specific threat"
+      }
+    },
+    {
       "name": "jhi_service.exe",
       "sha256": "4e30d1ed6bbd6c385a665d347342b72f84877589fe63d32268a68bda61ce55d4",
       "sources": [
