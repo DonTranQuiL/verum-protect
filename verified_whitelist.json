@@ -1535,6 +1535,25 @@
       "last_checked": "2026-09-26T18:04:48Z"
     },
     {
+      "name": "firefox installer.exe",
+      "sha256": "b4aed9a221b4f4b9217d44955b2fdce6ae16f243161e65f5ea20c8b2b3456e11",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-29T09:19:36Z",
+      "last_checked": "2026-12-29T09:19:36Z",
+      "hybrid_analysis": {
+        "verdict": "whitelisted"
+      }
+    },
+    {
       "name": "fontdrvhost.exe",
       "sha256": "9f113da82a5527c67693a63f8bfa20c20f3ab72e04be74c25c2917e61973e032",
       "sources": [
