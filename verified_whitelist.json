@@ -131,6 +131,25 @@
       }
     },
     {
+      "name": "actionsshim.dll",
+      "sha256": "0ed13a7d461ab76a75752ced412decb5b657ccca14c109167699d53e256275c4",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:59:21Z",
+      "last_checked": "2026-12-30T21:59:21Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "adb.exe",
       "sha256": "56656270da132f44e9cb4fb86a12ba965635c80423d43dcdd944d9fec4ab4622",
       "sources": [
@@ -318,6 +337,25 @@
       "last_checked": "2026-09-26T18:04:15Z"
     },
     {
+      "name": "applytrustoffline.exe",
+      "sha256": "2b621771e816b4afc23761940c06f5b730d9c4f70e27be95f6373cca41d3314a",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 72
+      },
+      "first_verified": "2026-12-30T21:58:41Z",
+      "last_checked": "2026-12-30T21:58:41Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
       "name": "appprovisioningplugin.exe",
       "sha256": "88b48f65489bc688239b5e979cb7457f98d7d5b1183cf4ff123717ee88869300",
       "sources": [
@@ -457,6 +495,25 @@
       },
       "first_verified": "2026-10-02T09:28:39Z",
       "last_checked": "2026-10-02T09:28:39Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "assistant_installer.exe",
+      "sha256": "06b9a76dd0039ea788170496abb880233224aec8f5ba9360f7985475225b3ac9",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:27Z",
+      "last_checked": "2026-12-30T21:58:27Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
       }
@@ -796,6 +853,25 @@
       "last_checked": "2026-09-26T18:04:20Z"
     },
     {
+      "name": "audiokse.dll",
+      "sha256": "8d1c91a5cc4f12b87955faa8a8741a9ca67e3cfaa5f6b4341ea78905c352304c",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:43Z",
+      "last_checked": "2026-12-30T21:58:43Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "autonomicmgr.exe",
       "sha256": "9c416521b24e1bf14dfb1291efe497b81af609b6cba24da2d65ce168c1d2db49",
       "sources": [
@@ -898,6 +974,63 @@
       }
     },
     {
+      "name": "browsersdkdllshim.dll",
+      "sha256": "f591c84e143c976bef787c60509ceaaaf9c0fb8d873493f532c892a8ac4d36cc",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 43
+      },
+      "first_verified": "2026-12-30T21:59:20Z",
+      "last_checked": "2026-12-30T21:59:20Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "cfgsppolicy.dll",
+      "sha256": "c4d692774ebd7f35c3a839600ae466a21f088d915f16c08eb2b9c4d0d5619332",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:44Z",
+      "last_checked": "2026-12-30T21:58:44Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
+      "name": "chatgpt.exe",
+      "sha256": "3faf2e19ac473cffee6b2b27199bd922b5aedeb3c9f5b7c73f2f488f3824bbb3",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:26Z",
+      "last_checked": "2026-12-30T21:58:26Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "chatgpt.exe",
       "sha256": "8fb63474e98f6651105fd78c575be5ebae67fb869849b16e7a940f2da54c28ab",
       "sources": [
@@ -932,6 +1065,25 @@
       "last_checked": "2026-09-26T21:57:27Z"
     },
     {
+      "name": "clipup.exe",
+      "sha256": "870915b003b04289483e4931c54ea03463a4135eb448b7208a665c154fc91208",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 67
+      },
+      "first_verified": "2026-12-30T21:58:46Z",
+      "last_checked": "2026-12-30T21:58:46Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
       "name": "codex-computer-use-swift.exe",
       "sha256": "76439e11d1ba548251ca0224158002bd8747a2baac4d20363cc7910f26523b8e",
       "sources": [
@@ -946,6 +1098,25 @@
       },
       "first_verified": "2026-10-01T19:17:21Z",
       "last_checked": "2026-10-01T19:17:21Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "codex-windows-sandbox-service.exe",
+      "sha256": "253b7d15a86f53a9888be3d75ea8e95f03474c97a93163937ea4c28ed647e665",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 64
+      },
+      "first_verified": "2026-12-30T21:58:22Z",
+      "last_checked": "2026-12-30T21:58:22Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
       }
@@ -1032,6 +1203,25 @@
       },
       "first_verified": "2026-09-26T18:04:23Z",
       "last_checked": "2026-09-26T18:04:23Z"
+    },
+    {
+      "name": "crashhelper.exe",
+      "sha256": "4054b9ff0ee03b5b546044971f8a6b324df872bca0fa889c0a04f589bd32fbf3",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:12Z",
+      "last_checked": "2026-12-30T21:58:12Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
     },
     {
       "name": "crashhelper.exe",
@@ -1250,6 +1440,25 @@
     },
     {
       "name": "discord.exe",
+      "sha256": "995a26b933a8b2320096b4470f8cbd6ac4422b734b21a10671873970cdf06376",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 60
+      },
+      "first_verified": "2026-12-30T21:58:20Z",
+      "last_checked": "2026-12-30T21:58:20Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
+      "name": "discord.exe",
       "sha256": "9ba77c6169112c90b06190e24d553492b44bcc8445e7707e03f6458a1b799b64",
       "sources": [
         "virustotal",
@@ -1433,6 +1642,44 @@
       "last_checked": "2026-09-26T18:04:44Z"
     },
     {
+      "name": "etdapi.dll",
+      "sha256": "58e3f3e31c0165bb6d00349b5c0b1772ca28552f5c50bc4023b12005d0fd7852",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-30T21:58:34Z",
+      "last_checked": "2026-12-30T21:58:34Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
+      "name": "etduninst.dll",
+      "sha256": "cd76f9affabbf95def46016efb06da06be941da36d0297ff64b05e938b5377b0",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 67
+      },
+      "first_verified": "2026-12-30T21:58:36Z",
+      "last_checked": "2026-12-30T21:58:36Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
       "name": "exodus.exe",
       "sha256": "ecd307f2bf0723aa6025c155506ce7082c6179af834893ebfbe6f6475e535af7",
       "sources": [
@@ -1551,6 +1798,25 @@
       "last_checked": "2026-12-29T09:19:36Z",
       "hybrid_analysis": {
         "verdict": "whitelisted"
+      }
+    },
+    {
+      "name": "fixppo.exe",
+      "sha256": "5973179207244659af186ec4f4e621553026444eb81b894774ca57c84b80b94e",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 72
+      },
+      "first_verified": "2026-12-30T21:59:29Z",
+      "last_checked": "2026-12-30T21:59:29Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
       }
     },
     {
@@ -1699,6 +1965,25 @@
       "last_checked": "2026-10-02T09:29:18Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "gemini.exe",
+      "sha256": "3c088195ed36b58d30c75a80ff443ac0800cdadbcc3d44b9fb6284f96fe3fd8e",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 66
+      },
+      "first_verified": "2026-12-30T21:58:17Z",
+      "last_checked": "2026-12-30T21:58:17Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
       }
     },
     {
@@ -2075,6 +2360,25 @@
       }
     },
     {
+      "name": "ig.exe",
+      "sha256": "81f140742d276ce65fbeb89f8dd5dfcc2e8b74f22d02a74cb6a654dde13c4aa0",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:59:18Z",
+      "last_checked": "2026-12-30T21:59:18Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "imf.exe",
       "sha256": "0d679b396cd6afbe175fd88033f0533020393f1da30a5469261680b16577dd26",
       "sources": [
@@ -2187,6 +2491,44 @@
       },
       "first_verified": "2026-12-27T14:19:22Z",
       "last_checked": "2026-12-27T14:19:22Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
+      "name": "inkobj.dll",
+      "sha256": "b1253ccaefcff9ab44b52fd98f91ba1850d363fcda15a7541c4424039004d047",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 73
+      },
+      "first_verified": "2026-12-30T21:58:32Z",
+      "last_checked": "2026-12-30T21:58:32Z",
+      "hybrid_analysis": {
+        "verdict": "no specific threat"
+      }
+    },
+    {
+      "name": "inkobj.dll",
+      "sha256": "d59128dbddc8f5b00429a629c6a5211b068774907884f695ebb10ed2af43c490",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 72
+      },
+      "first_verified": "2026-12-30T21:58:58Z",
+      "last_checked": "2026-12-30T21:58:58Z",
       "hybrid_analysis": {
         "verdict": "not found"
       }
@@ -2449,6 +2791,25 @@
       "last_checked": "2026-09-26T18:05:15Z"
     },
     {
+      "name": "libvirtualcam.dll",
+      "sha256": "a8d9b963d3f7c2a29d7bd908982cfe7625db3ac99d14e9bb2c6e965a2594f7b4",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 72
+      },
+      "first_verified": "2026-12-30T21:59:00Z",
+      "last_checked": "2026-12-30T21:59:00Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
       "name": "lightingservice.exe",
       "sha256": "a711b9776ac0279256d22389478d44e3a51a1909c75a3bf03158cf9d5b91d3db",
       "sources": [
@@ -2612,6 +2973,25 @@
     },
     {
       "name": "malwarebytes.exe",
+      "sha256": "dc86d02aaf095b8ba12e65e267169c64ec25a37c68ca495c6cf177d86a1001f4",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:31Z",
+      "last_checked": "2026-12-30T21:58:31Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "malwarebytes.exe",
       "sha256": "f668f511118090e7ab4ccdd32bf497dbb5fd5572d2bd1e1f94ba340024cad192",
       "sources": [
         "virustotal",
@@ -2624,6 +3004,63 @@
       },
       "first_verified": "2026-09-26T18:05:24Z",
       "last_checked": "2026-09-26T18:05:24Z"
+    },
+    {
+      "name": "mbae-api-na.dll",
+      "sha256": "6aee09c65a2f22658a8a74459df2b9df5c81c5ec7d853e496794ef6f52ed8924",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-30T21:59:16Z",
+      "last_checked": "2026-12-30T21:59:16Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "mbae.dll",
+      "sha256": "523a8858117a691eb787348186d038b31cc0e59a9c2defdea11eb0a8fc7f6eec",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:59:14Z",
+      "last_checked": "2026-12-30T21:59:14Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "mbae64.dll",
+      "sha256": "bd25a747e6aaf00678eb705cafa894897241695ddc176b0993904d280a882054",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-30T21:59:13Z",
+      "last_checked": "2026-12-30T21:59:13Z",
+      "hybrid_analysis": {
+        "verdict": "no specific threat"
+      }
     },
     {
       "name": "mbambgnativemsg.exe",
@@ -2640,6 +3077,25 @@
       },
       "first_verified": "2026-10-02T09:29:42Z",
       "last_checked": "2026-10-02T09:29:42Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "mbamservice.exe",
+      "sha256": "21acc143e924509b8a6024f68143e261e0f62ed9fabd92dc28da9bc5fdcea74e",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:24Z",
+      "last_checked": "2026-12-30T21:58:24Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
       }
@@ -2674,6 +3130,25 @@
       },
       "first_verified": "2026-10-02T09:29:44Z",
       "last_checked": "2026-10-02T09:29:44Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "mbamsi32.dll",
+      "sha256": "88d5fca08ce5ac943f4a0640f3fbcbc7937c2b89fe86b3547920bae2bc003bbe",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-30T21:59:11Z",
+      "last_checked": "2026-12-30T21:59:11Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
       }
@@ -2773,6 +3248,44 @@
       }
     },
     {
+      "name": "microsoft.diasymreader.native.amd64.dll",
+      "sha256": "d6dffcfd21a8648fdeff8b7c7145a0beda20dc08744217ad34fb5d1a51416250",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 66
+      },
+      "first_verified": "2026-12-30T21:59:10Z",
+      "last_checked": "2026-12-30T21:59:10Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
+      "name": "microsoft.ui.input.dll",
+      "sha256": "f0cd283d139aa6d8dabbb7ddb4e9e030c3fd8ae7f3825437034c1ecf63154306",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 65
+      },
+      "first_verified": "2026-12-30T21:59:05Z",
+      "last_checked": "2026-12-30T21:59:05Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "microsoftedge_x64_154.0.4258.37_153.0.4234.48.exe",
       "sha256": "05604e36be9cb1339b958aa9f7f4b919c4efdd80ab0ce149befab4c034f1e446",
       "sources": [
@@ -2845,6 +3358,25 @@
       "last_checked": "2026-09-26T22:06:55Z"
     },
     {
+      "name": "mkrcfg.dll",
+      "sha256": "b78533196b29850e9b2cb0e62ab2834ed136fdba1461a291864850eb75c788eb",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 68
+      },
+      "first_verified": "2026-12-30T21:59:26Z",
+      "last_checked": "2026-12-30T21:59:26Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
       "name": "mosquitto.exe",
       "sha256": "daa688dbc3685890999084da72f98ea0fae9557f7544a2cb96b44ef46563f2a2",
       "sources": [
@@ -2858,6 +3390,25 @@
       },
       "first_verified": "2026-09-26T21:57:33Z",
       "last_checked": "2026-09-26T21:57:33Z"
+    },
+    {
+      "name": "moucfg.dll",
+      "sha256": "bff9ebf5c0f5363a21fc893d7ce9a0a42318b2255962c964069fdf74e87cf667",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:59:24Z",
+      "last_checked": "2026-12-30T21:59:24Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
     },
     {
       "name": "mousocoreworker.exe",
@@ -3058,6 +3609,82 @@
       "last_checked": "2026-10-02T20:26:13Z",
       "hybrid_analysis": {
         "verdict": "no specific threat"
+      }
+    },
+    {
+      "name": "msadce.dll",
+      "sha256": "bf1fca7fa00f5bb2ed4c1eb1250ca1809180870785c21c5f12f4fc3005b6b060",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:53Z",
+      "last_checked": "2026-12-30T21:58:53Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "msadco.dll",
+      "sha256": "d8b9dda10946c3f984c9f5ceaac58cfc73c3592695c884bb97e47db4d8f43a4e",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:58:51Z",
+      "last_checked": "2026-12-30T21:58:51Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
+      "name": "msado15.dll",
+      "sha256": "dd30eea1494e8c26c26b951e5bbe359b900ea27bb685902ea88e3d19d141a79d",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:58:55Z",
+      "last_checked": "2026-12-30T21:58:55Z",
+      "hybrid_analysis": {
+        "verdict": "no specific threat"
+      }
+    },
+    {
+      "name": "mscordbi.dll",
+      "sha256": "6f08072fb1268cd066df557ef73d88a1cea954dd297a17a64d0f7730c0d344a6",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:59:08Z",
+      "last_checked": "2026-12-30T21:59:08Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
       }
     },
     {
@@ -3349,6 +3976,25 @@
       }
     },
     {
+      "name": "oledb32.dll",
+      "sha256": "81c659cd4f411cee89e2af8de4ed0a14b50c243dbe91d5f48c67021d4cd69ecc",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:49Z",
+      "last_checked": "2026-12-30T21:58:49Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "ollama app.exe",
       "sha256": "799df7ef274a62d1a1bf0137b1a5d24e0d78cfb07973b674b2f73ebd0ce706d2",
       "sources": [
@@ -3578,6 +4224,25 @@
       },
       "first_verified": "2026-09-29T20:22:18Z",
       "last_checked": "2026-09-29T20:22:18Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "photoviewer.dll",
+      "sha256": "578434098e1a141e9a52fa6526dd75dd074b149789ce007b3624b6053c017906",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 72
+      },
+      "first_verified": "2026-12-30T21:58:38Z",
+      "last_checked": "2026-12-30T21:58:38Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
       }
@@ -3965,6 +4630,25 @@
       }
     },
     {
+      "name": "rtscom.dll",
+      "sha256": "1916efe42414a09b55c23b82e8fcaa16aa9d9e65ada0c2a709ea2afbe6a36961",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:58:56Z",
+      "last_checked": "2026-12-30T21:58:56Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "runtimebroker.exe",
       "sha256": "ea3acd22aa7823bae51420b707551f46a291f76e10285cd0ece61a9bdf16734b",
       "sources": [
@@ -4008,6 +4692,25 @@
       },
       "first_verified": "2026-09-26T18:05:58Z",
       "last_checked": "2026-09-26T18:05:58Z"
+    },
+    {
+      "name": "sdbinst.exe",
+      "sha256": "f46f5c25953111cc5364d6b43506277c2834d7c241a2f19c8283e1709abb3e11",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-30T21:58:13Z",
+      "last_checked": "2026-12-30T21:58:13Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
     },
     {
       "name": "sdiagnhost.exe",
@@ -4292,6 +4995,25 @@
       "last_checked": "2026-09-26T18:06:18Z"
     },
     {
+      "name": "sndvol.exe",
+      "sha256": "af14183d80e93a304d890eec17a3c961c6e2751f7814630168b0e8fa44244d0d",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:58:19Z",
+      "last_checked": "2026-12-30T21:58:19Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "spatialaudiolicensesrv.exe",
       "sha256": "22b1faffaf257c9a5a115bd05d901450d1d3a010725de3be386b8e5b90f2b6f6",
       "sources": [
@@ -4388,6 +5110,25 @@
       "last_checked": "2026-09-26T18:06:23Z"
     },
     {
+      "name": "startallbackcfg.exe",
+      "sha256": "c57ecd70bd8982b037397c2f6f0d527495032013ed94504963f69d12541bbe4f",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:29Z",
+      "last_checked": "2026-12-30T21:58:29Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "startmenuexperiencehost.exe",
       "sha256": "92a0004d16ae425aab484de3312b8a65e84226f8f5ed2fc0b26e49b1e83e1ee4",
       "sources": [
@@ -4480,6 +5221,25 @@
       },
       "first_verified": "2026-09-26T18:06:29Z",
       "last_checked": "2026-09-26T18:06:29Z"
+    },
+    {
+      "name": "system.management.automation.dll",
+      "sha256": "1c14f341c13ee97fca63378959a40fb8172e2411f583a8f1c4dc8fc91804840d",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T21:58:39Z",
+      "last_checked": "2026-12-30T21:58:39Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
     },
     {
       "name": "systemsettings.exe",
@@ -4672,6 +5432,25 @@
       },
       "first_verified": "2026-09-26T18:06:43Z",
       "last_checked": "2026-09-26T18:06:43Z"
+    },
+    {
+      "name": "tponscr.dll",
+      "sha256": "9e2ff4ffa6e731572f85c85547b032c01adc9c06634307a2f671274ac20bcc61",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:59:23Z",
+      "last_checked": "2026-12-30T21:59:23Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
     },
     {
       "name": "tposd.exe",
@@ -5011,6 +5790,25 @@
       "last_checked": "2026-09-26T18:06:55Z"
     },
     {
+      "name": "vboxmanage.exe",
+      "sha256": "e33e2d41b2277373f5f5fd80c1460b825232cdc5710dc92e59446820cfa652ee",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:59:03Z",
+      "last_checked": "2026-12-30T21:59:03Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "vds.exe",
       "sha256": "aac1c657ed782e708da9f9ad46d715b0e151826d9cbd2089451ec4a90576d0b5",
       "sources": [
@@ -5341,6 +6139,44 @@
       "last_checked": "2026-12-27T14:23:32Z",
       "hybrid_analysis": {
         "verdict": "no specific threat"
+      }
+    },
+    {
+      "name": "wpfgfx_cor3.dll",
+      "sha256": "5245476eed26c58e120dbad3cb138f8d7fac755836b611def109fee0d78aecb9",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2026-12-30T21:59:02Z",
+      "last_checked": "2026-12-30T21:59:02Z",
+      "hybrid_analysis": {
+        "verdict": "no specific threat"
+      }
+    },
+    {
+      "name": "wpfgfx_cor3.dll",
+      "sha256": "836ebdeb19475fcec7c9edfda4c8ac53359b8282690aac5cd681b7726ec4863b",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 68
+      },
+      "first_verified": "2026-12-30T21:59:06Z",
+      "last_checked": "2026-12-30T21:59:06Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
       }
     },
     {
