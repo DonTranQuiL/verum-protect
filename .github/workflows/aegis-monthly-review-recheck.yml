@@ -1,0 +1,52 @@
+name: AEGIS monthly review re-check
+
+# Read-only monthly re-check of the human review queue.
+# Looks only at lines with disposition "review" in
+# pending/needs_review.txt: CIRCL hashlookup first (no key), then one
+# VirusTotal lookup per hash CIRCL does not know (>= 16 s apart).
+# About 20 VirusTotal lookups a month. Results go to the job summary.
+# Never edits files, opens PRs or promotes anything.
+
+on:
+  schedule:
+    # 1st of every month, 06:17 UTC (07:17 CET / 08:17 CEST)
+    - cron: '17 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aegis-monthly-review-recheck
+  cancel-in-progress: false
+
+jobs:
+  recheck:
+    name: Monthly review re-check
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Re-check review lines
+        env:
+          VIRUSTOTAL_API_KEY: ${{ secrets.VIRUSTOTAL_API_KEY }}
+          AEGIS_VT_MIN_INTERVAL_SECONDS: '16'
+          AEGIS_REPORT_PATH: ${{ runner.temp }}/aegis-monthly-review-recheck.json
+        run: |
+          python .github/scripts/monthly_review_recheck.py
+
+      - name: Check the working tree is unchanged
+        run: |
+          git diff --exit-code --stat
+          test -z "$(git status --porcelain)"
