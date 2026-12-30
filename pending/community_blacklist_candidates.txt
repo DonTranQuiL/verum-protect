@@ -1,8 +1,10 @@
-3uairplayer.exe
-aicwifiservice.exe
-fake_photo.jpg
-opera.exe
-imfbigupgrade.exe
-exodus.exe
-dojsup57u5
-v9-live-block-verify.example.invalid
+# AEGIS community blacklist candidates. Advisory only; never blocked automatically.
+# A human reviews these lines and may open a PR.
+#
+# Format (one per line, '#' starts a comment):
+#   <sha256>                 the exact file
+#   <name>|<sha256>          filename pinned to one exact file
+#
+# Name-only lines (no SHA-256), website / domain blocks and test
+# entries are not accepted here: a name-only blacklist would block
+# every file with that name, including legitimate software.

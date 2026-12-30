@@ -5222,6 +5222,26 @@ def addition_policy(
     """
 
     if feed_type != "whitelist":
+
+        # Blacklist: a name-only line (no SHA-256) would block
+        # every file with that name, including legitimate
+        # software (opera.exe, exodus.exe, ...). Website / domain
+        # blocks from the browser integration and test entries
+        # arrived this way too. Only hash-identified entries
+        # (bare hash or "name|<sha256>") are accepted.
+        if kind == "name":
+
+            return (
+                "error",
+                f"PR addition {path}: name-only blacklist "
+                "entry has no SHA-256; a name-only blacklist "
+                "would block every file with that name. "
+                "Submit the file as '<sha256>' or "
+                "'name|<sha256>'. Website / domain blocks and "
+                "test entries do not belong in the file "
+                f"blacklist: {value!r}",
+            )
+
         return None
 
     if path == GLOBAL_WHITELIST_PATH:
