@@ -2914,6 +2914,25 @@
     },
     {
       "name": "mpclient.dll",
+      "sha256": "6060fdc756c6cedc1a014dd9e4b56991ca26d369b8f4b0bbb4cca8ff060d07ee",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 72
+      },
+      "first_verified": "2026-12-30T07:46:43Z",
+      "last_checked": "2026-12-30T07:46:43Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "mpclient.dll",
       "sha256": "94c025d51a74e961e30b4bc3d0ca4799e268f5150fcfdba371701036d621c2f9",
       "sources": [
         "virustotal",
@@ -2927,6 +2946,63 @@
       },
       "first_verified": "2026-12-28T11:22:48Z",
       "last_checked": "2026-12-28T11:22:48Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "mpclient.dll",
+      "sha256": "b5d4736047fe78a527a5d142c28f07646e43604ea8575c82f6cacecc6d49b54e",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-30T07:47:08Z",
+      "last_checked": "2026-12-30T07:47:08Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "mpclient.dll",
+      "sha256": "b9ed419f91ced07bcd09c6c719f55755fcd60d9fecde52b11fc9b3c547302c47",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T07:46:57Z",
+      "last_checked": "2026-12-30T07:46:57Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "mpclient.dll",
+      "sha256": "d2c879e31bf0cee668b76ee15bf619633513d9710318d0c11a6b093532f3fe62",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-30T07:46:53Z",
+      "last_checked": "2026-12-30T07:46:53Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
       }
@@ -3607,6 +3683,63 @@
       },
       "first_verified": "2026-09-26T18:05:46Z",
       "last_checked": "2026-09-26T18:05:46Z"
+    },
+    {
+      "name": "protectionmanagement.dll",
+      "sha256": "2e531efabb26249dca9e0b581a7ec8ce0710fa728b5733ff13246ec26347e892",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 72
+      },
+      "first_verified": "2026-12-30T07:46:36Z",
+      "last_checked": "2026-12-30T07:46:36Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "protectionmanagement.dll",
+      "sha256": "9ae10fd7584f7f993f7ece75795a67d31908c2fed70e2d87eeb0348feda15355",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-30T07:46:53Z",
+      "last_checked": "2026-12-30T07:46:53Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "protectionmanagement.dll",
+      "sha256": "fca7362cc634d7659f8acedb55ee9dc13c36cae6eafbfd4f7de07b5e690a1273",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 71
+      },
+      "first_verified": "2026-12-30T07:46:46Z",
+      "last_checked": "2026-12-30T07:46:46Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
     },
     {
       "name": "provtool.exe",
