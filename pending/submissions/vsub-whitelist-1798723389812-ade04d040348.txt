@@ -1,0 +1,6 @@
+# AEGIS community submission
+# type: whitelist
+# submission_id: vsub-whitelist-1798723389812-ade04d040348
+# client_version: 1.0.0
+# evidence: {"authenticode_signed":true,"signer":"Discord Inc.","source":"signed_whitelist","vt_malicious":null,"yara_matches":[]}
+discord.exe|0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
