@@ -2213,6 +2213,25 @@
       }
     },
     {
+      "name": "hwinfo32.dll",
+      "sha256": "cb81c7cbd229b639f24db6655edc67f4c32954778d24e086d45a7229cc58351c",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2026-12-31T13:02:16Z",
+      "last_checked": "2026-12-31T13:02:16Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "ia.exe",
       "sha256": "9c6967c8c856adab26635dad4236e775e2d86970f01f5cced03b82461bddcbe6",
       "sources": [
