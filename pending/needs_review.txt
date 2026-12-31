@@ -10,6 +10,7 @@
 #
 # Maintained by the AEGIS promotion job. Do not add production trust from here.
 
+a.exe|0000000000000000000000000000000000000000000000000000000000000000|review|whitelist hash (hash) is unknown to every reputation provider that can vouch for it (CIRCL hashlookup, VirusTotal with 0 detections); it cannot be trusted automatically - manual review required
 carescan.exe|edbc0c2ca1e87fb9f1c07d8892ffa0e6e8dfffa4af814ee12d9fa803cbae386b|review|VT 1/71 malicious; VirusTotal: whitelist hash has 1 malicious detections: (hash); whitelist hash (hash) is unknown to every reputation provider that can vouch for it (CIRCL hashlookup, VirusTotal with
 chatgpt installer.exe|337c5fcf3b12628379c0df7613eba08154e958713a7235d6cb659f64cfef772d|review|whitelist hash (hash) is unknown to every reputation provider that can vouch for it (CIRCL hashlookup, VirusTotal with 0 detections); it cannot be trusted automatically - manual review required
 curl.exe|bec2b15c2fb3e24314c72c69b00e3253ba47e12d6058ab6df043cecfe7db3beb|hard_reject|VT 0/71 malicious; high-risk executable cannot be promoted to whitelist, even pinned to a SHA-256: 'curl.exe'
