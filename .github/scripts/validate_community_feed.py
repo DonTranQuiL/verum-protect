@@ -237,6 +237,36 @@ PROMOTION_TITLE = "AEGIS verified promotion"
 PROMOTION_MARKER = "<!-- aegis-promotion-report -->"
 
 
+# Per-submission files written by the protect-gate Worker
+# (schema v2, and schema v1 with a server-generated id). Each
+# submission gets its own file on its own staging branch
+# aegis-community-staging-<submission_id>. The file name is the
+# submission id; the header names the type.
+SUBMISSION_DIR = "pending/submissions"
+
+SUBMISSION_FILE_RE = re.compile(
+    r"^pending/submissions/"
+    r"(vsub-(whitelist|blacklist)-\d{13}-[0-9a-f]{12})\.txt$"
+)
+
+SUBMISSION_ENTRY_RE = re.compile(
+    r"^[a-z0-9._ +()-]{1,128}\|[0-9a-f]{64}$"
+)
+
+SUBMISSION_MAX_ENTRIES = 200
+
+PENDING_BLACKLIST_PATH = (
+    "pending/community_blacklist_candidates.txt"
+)
+
+
+def is_submission_path(path: str) -> bool:
+
+    return bool(
+        SUBMISSION_FILE_RE.match(path or "")
+    )
+
+
 # Files a community PR is allowed to touch.
 FEED_PATHS = {
     path.relative_to(ROOT).as_posix()
@@ -2719,7 +2749,313 @@ def changed_additions(
             )
         )
 
+    additions.extend(
+        submission_additions(
+            base_sha,
+            head_sha,
+        )
+    )
+
     return additions
+
+
+# ============================================================
+# PER-SUBMISSION FILES (pending/submissions/<submission_id>.txt)
+# ============================================================
+
+def _submission_int(value):
+
+    if isinstance(value, bool):
+        return None
+
+    if isinstance(value, int):
+        return value
+
+    if isinstance(value, str) and value.strip().isdigit():
+        return int(value.strip())
+
+    return None
+
+
+def blacklist_evidence_problem(evidence) -> str | None:
+    """None when the evidence is enough for a blacklist candidate.
+
+    Mirrors the app's blacklist_evidence_is_sufficient():
+      - CIRCL known-benign hashes are never candidates;
+      - validly Authenticode-signed software needs strong
+        corroboration (vt_malicious >= 3 or a YARA match);
+      - objective malware proof is required: vt_malicious >= 2,
+        a YARA match, or a hard malware engine verdict.
+    The evidence comes from the submitting client, so it only
+    decides "candidate for a human" vs "needs review"; a
+    candidate is never trusted automatically.
+    """
+
+    if not isinstance(evidence, dict) or not evidence:
+        return "no malware evidence attached"
+
+    if evidence.get("circl_known_benign") is True:
+        return "CIRCL marks this hash as known benign"
+
+    vt = _submission_int(
+        evidence.get("vt_malicious")
+    ) or 0
+
+    yara = evidence.get("yara_matches")
+
+    has_yara = bool(yara) if isinstance(yara, (list, str)) else False
+
+    threat = str(
+        evidence.get("threat_type") or ""
+    ).strip().lower()
+
+    hard = any(
+        word in threat
+        for word in (
+            "malware",
+            "trojan",
+            "ransom",
+            "stealer",
+            "backdoor",
+            "worm",
+            "virus",
+            "spyware",
+            "keylogger",
+            "rootkit",
+            "botnet",
+            "miner",
+        )
+    )
+
+    if evidence.get("authenticode_signed") is True and not (
+        vt >= 3 or has_yara
+    ):
+        return (
+            "Authenticode-signed software without strong "
+            "corroboration (needs vt_malicious >= 3 or a YARA match)"
+        )
+
+    if vt >= 2 or has_yara or hard:
+        return None
+
+    return (
+        "no objective malware proof (needs vt_malicious >= 2, "
+        "a YARA match, or a malware threat_type)"
+    )
+
+
+def parse_submission(
+    rel: str,
+    text: str,
+):
+    """Parse one submission file.
+
+    Returns (feed_type, entries, problems, evidence).
+    feed_type comes from the file name and must match the header.
+    """
+
+    match = SUBMISSION_FILE_RE.match(rel)
+
+    submission_id = match.group(1)
+
+    id_type = match.group(2)
+
+    header = {}
+
+    entries = []
+
+    problems = []
+
+    for raw in text.splitlines():
+
+        line = raw.strip()
+
+        if not line:
+            continue
+
+        if line.startswith("#"):
+
+            body = line.lstrip("#").strip()
+
+            if ":" in body:
+
+                key, _, value = body.partition(":")
+
+                key = key.strip().lower()
+
+                if key in {
+                    "type",
+                    "submission_id",
+                    "client_version",
+                    "evidence",
+                } and key not in header:
+                    header[key] = value.strip()
+
+            continue
+
+        entries.append(line)
+
+    feed_type = header.get("type", "").lower()
+
+    if feed_type not in {"whitelist", "blacklist"}:
+
+        problems.append(
+            f"missing or invalid '# type:' header ({feed_type!r})"
+        )
+
+        feed_type = id_type
+
+    elif feed_type != id_type:
+
+        problems.append(
+            f"header type {feed_type!r} does not match "
+            f"submission id {submission_id}"
+        )
+
+    if header.get("submission_id", submission_id) != submission_id:
+
+        problems.append(
+            "header submission_id does not match the file name"
+        )
+
+    evidence = None
+
+    if "evidence" in header:
+
+        try:
+            evidence = json.loads(header["evidence"])
+        except ValueError:
+            problems.append("evidence header is not valid JSON")
+
+    if len(entries) > SUBMISSION_MAX_ENTRIES:
+
+        problems.append(
+            f"{len(entries)} entries; maximum is "
+            f"{SUBMISSION_MAX_ENTRIES}"
+        )
+
+    return (
+        feed_type,
+        entries,
+        problems,
+        evidence,
+        submission_id,
+    )
+
+
+def submission_additions(
+    base_sha: str,
+    head_sha: str,
+):
+    """Entries of submission files added or changed by the PR.
+
+    Each returned tuple is (target_path, feed_type, value, meta).
+    The target is the feed the line is judged against:
+    global_whitelist.txt for whitelist submissions (green-only
+    scan, proof required) and
+    pending/community_blacklist_candidates.txt for blacklist
+    submissions. meta keeps the submission file and evidence.
+    """
+
+    try:
+
+        names = git_output(
+            "diff",
+            "--name-only",
+            "--no-renames",
+            "--diff-filter=AM",
+            f"{base_sha}...{head_sha}",
+            "--",
+            SUBMISSION_DIR,
+        )
+
+    except Exception:
+
+        names = git_output(
+            "diff",
+            "--name-only",
+            "--no-renames",
+            "--diff-filter=AM",
+            base_sha,
+            head_sha,
+            "--",
+            SUBMISSION_DIR,
+        )
+
+    out = []
+
+    for rel in sorted(
+        {
+            line.strip()
+            for line in names.splitlines()
+            if line.strip()
+        }
+    ):
+
+        if not is_submission_path(rel):
+            continue
+
+        text = git_file(
+            head_sha,
+            ROOT / rel,
+        )
+
+        if text is None:
+            continue
+
+        (
+            feed_type,
+            entries,
+            problems,
+            evidence,
+            submission_id,
+        ) = parse_submission(
+            rel,
+            text,
+        )
+
+        target = (
+            GLOBAL_WHITELIST_PATH
+            if feed_type == "whitelist"
+            else PENDING_BLACKLIST_PATH
+        )
+
+        meta = {
+            "submission": rel,
+            "submission_id": submission_id,
+            "submission_problems": problems,
+            "evidence": evidence,
+        }
+
+        if not entries:
+
+            out.append(
+                (
+                    target,
+                    feed_type,
+                    f"(empty submission {submission_id})",
+                    dict(
+                        meta,
+                        submission_problems=problems
+                        + ["submission contains no entries"],
+                    ),
+                )
+            )
+
+            continue
+
+        for value in entries:
+
+            out.append(
+                (
+                    target,
+                    feed_type,
+                    value.lower(),
+                    meta,
+                )
+            )
+
+    return out
 
 
 # ============================================================
@@ -5355,10 +5691,10 @@ def phase_validate(
     ) if args.base_sha else {}
 
     new_additions = [
-        (path, feed_type, value)
-        for path, feed_type, value in additions
-        if classify(value)[1]
-        not in base_values.get(path, set())
+        addition
+        for addition in additions
+        if classify(addition[2])[1]
+        not in base_values.get(addition[0], set())
     ]
 
     data["already_in_base"] = (
@@ -5397,6 +5733,7 @@ def phase_validate(
         path
         for path in all_changed
         if path not in FEED_PATHS
+        and not is_submission_path(path)
     ]
 
     data[
@@ -5501,11 +5838,15 @@ def phase_validate(
     # Indices of errors raised for ONE added line (staging mode).
     line_error_ids = set()
 
-    for (
-        path,
-        feed_type,
-        value,
-    ) in additions:
+    for addition in additions:
+
+        path, feed_type, value = addition[:3]
+
+        submission_meta = (
+            addition[3]
+            if len(addition) > 3
+            else None
+        )
 
         errors_before = len(
             data["errors"]
@@ -5526,6 +5867,32 @@ def phase_validate(
             "normalized":
                 normalized,
         }
+
+        if submission_meta:
+
+            item.update(
+                submission_meta
+            )
+
+            problems = list(
+                submission_meta.get(
+                    "submission_problems"
+                )
+                or []
+            )
+
+            if not SUBMISSION_ENTRY_RE.match(value):
+
+                problems.append(
+                    "entry is not strict "
+                    "'name|<lowercase sha256>'"
+                )
+
+            if problems:
+
+                item["submission_invalid"] = "; ".join(
+                    problems
+                )
 
         data[
             "entries"
@@ -6762,6 +7129,40 @@ def build_promotion(
         seen.add(
             marker
         )
+
+        if item.get("submission"):
+
+            verdict["submission"] = item["submission"]
+
+            problem = item.get(
+                "submission_invalid"
+            )
+
+            if (
+                not problem
+                and verdict["feed_type"] == "blacklist"
+            ):
+
+                problem = blacklist_evidence_problem(
+                    item.get("evidence")
+                )
+
+                if problem:
+                    problem = (
+                        "blacklist submission without "
+                        f"sufficient evidence: {problem}"
+                    )
+
+            if (
+                problem
+                and verdict["status"] != "ignored"
+            ):
+
+                verdict["status"] = "rejected"
+
+                verdict["reasons"] = [
+                    f"{item['submission']}: {problem}"
+                ]
 
         verdicts.append(
             verdict
