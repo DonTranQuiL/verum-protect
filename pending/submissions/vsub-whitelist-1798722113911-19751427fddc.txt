@@ -1,0 +1,6 @@
+# AEGIS community submission
+# type: whitelist
+# submission_id: vsub-whitelist-1798722113911-19751427fddc
+# client_version: 1.0.0
+# evidence: {"authenticode_signed":true,"controller":"Scanner","signer":"Valid (Martin Malik - REALiX)","source":"signed_whitelist","vt_malicious":null,"yara_matches":[]}
+hwinfo32.dll|cb81c7cbd229b639f24db6655edc67f4c32954778d24e086d45a7229cc58351c
