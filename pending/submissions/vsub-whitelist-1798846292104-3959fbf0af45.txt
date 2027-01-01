@@ -1,0 +1,7 @@
+# AEGIS community submission
+# type: whitelist
+# submission_id: vsub-whitelist-1798846292104-3959fbf0af45
+# client_version: unknown
+# evidence: {}
+geminiconnector.exe|241eb52c5a570f2457db6c5f34b3291a62041d41e9a05463ed5b1d5b43bc5401
+powershell.exe|0ff6f2c94bc7e2833a5f7e16de1622e5dba70396f31c7d5f56381870317e8c46
