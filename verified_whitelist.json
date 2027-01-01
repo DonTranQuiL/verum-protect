@@ -2025,6 +2025,25 @@
       }
     },
     {
+      "name": "geminiconnector.exe",
+      "sha256": "241eb52c5a570f2457db6c5f34b3291a62041d41e9a05463ed5b1d5b43bc5401",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2027-01-01T23:32:07Z",
+      "last_checked": "2027-01-01T23:32:07Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "geminicrashpadhandler.exe",
       "sha256": "2f747362fa31920b378faef58becaa58411a4b6ef816b3a7393989817c251539",
       "sources": [
