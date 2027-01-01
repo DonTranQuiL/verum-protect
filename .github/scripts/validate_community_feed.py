@@ -872,6 +872,61 @@ def classify(value: str):
     )
 
 
+PLACEHOLDER_SHA256 = {
+    "0123456789abcdef" * 4,
+}
+
+MIN_SHA256_DISTINCT_CHARS = 10
+
+
+def is_placeholder_sha256(digest) -> bool:
+    """True for an obvious placeholder / test SHA-256."""
+
+    if not isinstance(digest, str):
+        return False
+
+    digest = digest.lower()
+
+    if not re.fullmatch(r"[0-9a-f]{64}", digest):
+        return False
+
+    # Also covers all-same-character hashes (64 x "0", 64 x "a").
+    return (
+        digest in PLACEHOLDER_SHA256
+        or len(set(digest)) < MIN_SHA256_DISTINCT_CHARS
+    )
+
+
+def placeholder_reason(digest: str) -> str:
+    return (
+        f"placeholder/test hash {digest.lower()}: "
+        "submit the SHA-256 computed from the real file"
+    )
+
+
+def entry_placeholder_sha256(value: str):
+    """Placeholder SHA-256 in an entry, including malformed submissions."""
+
+    indicator = value_indicator(value)
+
+    if indicator and is_placeholder_sha256(indicator):
+        return indicator
+
+    if "|" in value:
+
+        for part in value.split("|")[1:]:
+
+            part = part.strip().lower()
+
+            if part.startswith("sha256:"):
+                part = part[len("sha256:"):]
+
+            if is_placeholder_sha256(part):
+                return part
+
+    return None
+
+
 def value_indicator(value: str):
     """Hash a feed value is looked up by (None for names)."""
 
@@ -1002,6 +1057,16 @@ def validate_entry(
     # --------------------------------------------------------
 
     kind, normalized = classify(value)
+
+    indicator = value_indicator(value)
+
+    if indicator and is_placeholder_sha256(indicator):
+
+        data["errors"].append(
+            f"{where}: {placeholder_reason(indicator)}"
+        )
+
+        return False
 
     # --------------------------------------------------------
     # Filename / name
@@ -1364,6 +1429,13 @@ def collect_all(
             digest = value_indicator(
                 key
             )
+
+            if is_placeholder_sha256(digest):
+
+                data["errors"].append(
+                    f"{NEEDS_REVIEW_REL}:{entry['line']}: "
+                    + placeholder_reason(digest)
+                )
 
             if key in whitelist_values or (
                 digest
@@ -4698,6 +4770,10 @@ def reputation_items(
         if not indicator:
             continue
 
+        # Placeholder hashes are rejected without spending API quota.
+        if is_placeholder_sha256(indicator):
+            continue
+
         marker = (
             indicator,
             item["feed_type"],
@@ -5881,6 +5957,15 @@ def phase_validate(
                 or []
             )
 
+            placeholder = entry_placeholder_sha256(value)
+
+            if placeholder:
+
+                problems.insert(
+                    0,
+                    placeholder_reason(placeholder),
+                )
+
             if not SUBMISSION_ENTRY_RE.match(value):
 
                 problems.append(
@@ -6348,6 +6433,23 @@ def evaluate_entry(
 
         verdict["reasons"].append(
             f"not a community feed line: {path!r}"
+        )
+
+        return verdict
+
+    placeholder = entry_placeholder_sha256(
+        value.strip()
+    )
+
+    if placeholder:
+
+        kind, normalized = classify(value)
+
+        verdict.update(
+            kind=kind,
+            normalized=normalized,
+            status="rejected",
+            reasons=[placeholder_reason(placeholder)],
         )
 
         return verdict
@@ -6836,7 +6938,11 @@ def update_needs_review(
             or verdict.get("value")
         )
 
-        if not key or entry_ignored_name(key):
+        if (
+            not key
+            or entry_ignored_name(key)
+            or is_placeholder_sha256(value_indicator(key))
+        ):
             continue
 
         indicator = value_indicator(
@@ -6959,6 +7065,7 @@ def update_needs_review(
             key in in_feeds
             or (digest and digest in feed_hashes)
             or entry_ignored_name(key)
+            or is_placeholder_sha256(digest)
         ):
             del queue[key]
             removed += 1
@@ -7153,7 +7260,25 @@ def build_promotion(
                         f"sufficient evidence: {problem}"
                     )
 
-            if (
+            placeholder = entry_placeholder_sha256(
+                str(item.get("value", "")).strip()
+            )
+
+            if placeholder:
+
+                verdict["status"] = "rejected"
+
+                reason = placeholder_reason(placeholder)
+
+                if not any(
+                    reason in text
+                    for text in verdict["reasons"]
+                ):
+                    verdict["reasons"] = [
+                        f"{item['submission']}: {reason}"
+                    ]
+
+            elif (
                 problem
                 and verdict["status"] != "ignored"
             ):
