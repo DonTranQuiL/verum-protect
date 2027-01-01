@@ -1,0 +1,6 @@
+# AEGIS community submission
+# type: whitelist
+# submission_id: vsub-whitelist-1798846716084-bf9ab706b331
+# client_version: unknown
+# evidence: {}
+sc.exe|a452bfcb6000d03942ddfaddcda5a7eb121447ed99b1ba090446b4a989f1f7ae
