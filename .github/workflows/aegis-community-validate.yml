@@ -6,6 +6,9 @@ on:
       - 'pending/**'
       - 'global_whitelist.txt'
       - 'global_blacklist.txt'
+      - '.github/scripts/validate_community_feed.py'
+      - '.github/scripts/test_validate_community_feed.py'
+      - '.github/workflows/aegis-community-validate.yml'
 
   push:
     branches:
@@ -47,3 +50,7 @@ jobs:
           echo "Community blacklist entries are NOT automatically blocked."
           echo "Production changes require review."
           echo "=============================================="
+
+      - name: Run offline validator tests
+        run: |
+          python .github/scripts/test_validate_community_feed.py
