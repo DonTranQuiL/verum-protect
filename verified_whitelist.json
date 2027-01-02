@@ -1969,6 +1969,25 @@
     },
     {
       "name": "gemini.exe",
+      "sha256": "2d33bfbadc4f09e93ee32a09cc8480890fde335889a78984986f598339d57e9d",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 68
+      },
+      "first_verified": "2027-01-02T00:00:10Z",
+      "last_checked": "2027-01-02T00:00:10Z",
+      "hybrid_analysis": {
+        "verdict": "not found"
+      }
+    },
+    {
+      "name": "gemini.exe",
       "sha256": "3c088195ed36b58d30c75a80ff443ac0800cdadbcc3d44b9fb6284f96fe3fd8e",
       "sources": [
         "virustotal",
@@ -1984,6 +2003,25 @@
       "last_checked": "2026-12-30T21:58:17Z",
       "hybrid_analysis": {
         "verdict": "not found"
+      }
+    },
+    {
+      "name": "geminiapplauncher.exe",
+      "sha256": "38451446cc5e5dd52196f1bae02cdd6b6c427fa8bfefaffd9eb3d7e1c79d9657",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2027-01-02T00:00:12Z",
+      "last_checked": "2027-01-02T00:00:12Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
       }
     },
     {
@@ -2039,6 +2077,25 @@
       },
       "first_verified": "2027-01-01T23:32:07Z",
       "last_checked": "2027-01-01T23:32:07Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "geminicrashpadhandler.exe",
+      "sha256": "23d2af1b5e54bab217aa36fd4efb8582647d844fa7478c62f93ec7a30852a9b3",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2027-01-02T00:00:13Z",
+      "last_checked": "2027-01-02T00:00:13Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
       }
@@ -2868,6 +2925,25 @@
     },
     {
       "name": "litssvc.exe",
+      "sha256": "45cb60e40db04f0c3b7f99a8b660b22d1ef7cce88ec9961838f54bda33f80f82",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2027-01-02T00:00:15Z",
+      "last_checked": "2027-01-02T00:00:15Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "litssvc.exe",
       "sha256": "522e6b2cf08c47b866bf3a8de1e87eb8a661ac155fefed960f61e1d1b27c1984",
       "sources": [
         "virustotal",
@@ -3396,6 +3472,25 @@
       "last_checked": "2026-09-26T22:06:55Z"
     },
     {
+      "name": "microsoftedgeupdate.exe",
+      "sha256": "f69a7c2b90d27efe42ae4c9ad800ba572b69d05682523aebde53c89dc5c197cb",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2027-01-02T00:00:17Z",
+      "last_checked": "2027-01-02T00:00:17Z",
+      "hybrid_analysis": {
+        "verdict": "no specific threat"
+      }
+    },
+    {
       "name": "mkrcfg.dll",
       "sha256": "b78533196b29850e9b2cb0e62ab2834ed136fdba1461a291864850eb75c788eb",
       "sources": [
@@ -3755,6 +3850,25 @@
       },
       "first_verified": "2026-12-02T19:36:36Z",
       "last_checked": "2026-12-02T19:36:36Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "msedgewebview2.exe",
+      "sha256": "480db2225ed98d5969e3a26f90dfb06c5954bfbda980fe789bbdb4b99b428ee5",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2027-01-02T00:00:19Z",
+      "last_checked": "2027-01-02T00:00:19Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
       }
@@ -4199,6 +4313,25 @@
       }
     },
     {
+      "name": "opera_autoupdate.exe",
+      "sha256": "ef1189aa14dcebd24a07551d49f8594f5d0a9a50a59cc80758f6b2f45f3fe6be",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2027-01-02T00:00:20Z",
+      "last_checked": "2027-01-02T00:00:20Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "opera_crashreporter.exe",
       "sha256": "2d42cf92d7cca0e2214a45ed657ac79d325e601d0bec8d2d2a045f24214b1b8f",
       "sources": [
@@ -4228,6 +4361,25 @@
       },
       "first_verified": "2026-12-02T19:36:37Z",
       "last_checked": "2026-12-02T19:36:37Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "opera_crashreporter.exe",
+      "sha256": "ab474942ef523a4af09521408c22812af3c89d9f1eb299eabea6f2d8170a43e4",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 70
+      },
+      "first_verified": "2027-01-02T00:00:22Z",
+      "last_checked": "2027-01-02T00:00:22Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
       }
