@@ -1,0 +1,6 @@
+# AEGIS community submission
+# type: whitelist
+# submission_id: vsub-whitelist-1798856891172-22b8989fdf41
+# client_version: unknown
+# evidence: {}
+rundll32.exe|2f2321d2a3eeec2cdd7d921645c121bed75872435926ee97f3d53e7ee7662bf0
