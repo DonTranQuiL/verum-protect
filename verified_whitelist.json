@@ -3544,6 +3544,25 @@
       }
     },
     {
+      "name": "mountvol.exe",
+      "sha256": "305a4d2d4fb340ebeaf8bbcdf595425b6ec27145070e3366c51fcb6f31bef080",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 69
+      },
+      "first_verified": "2027-01-02T00:05:30Z",
+      "last_checked": "2027-01-02T00:05:30Z",
+      "hybrid_analysis": {
+        "verdict": "no specific threat"
+      }
+    },
+    {
       "name": "mousocoreworker.exe",
       "sha256": "d53742cac10bdfff42052d6ac5e13826c6ecf89988ae791a905e427587245459",
       "sources": [
@@ -6140,6 +6159,25 @@
       "last_checked": "2026-10-03T18:14:11Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "wermgr.exe",
+      "sha256": "70eaba59eaf531b3a0cfa038050329803633ac4a3370d65f06199fd2b127eb28",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 72
+      },
+      "first_verified": "2027-01-02T00:05:32Z",
+      "last_checked": "2027-01-02T00:05:32Z",
+      "hybrid_analysis": {
+        "verdict": "no specific threat"
       }
     },
     {
