@@ -1,0 +1,7 @@
+# AEGIS community submission
+# type: whitelist
+# submission_id: vsub-whitelist-1798848269846-3d02e3bf461d
+# client_version: unknown
+# evidence: {}
+mountvol.exe|305a4d2d4fb340ebeaf8bbcdf595425b6ec27145070e3366c51fcb6f31bef080
+wermgr.exe|70eaba59eaf531b3a0cfa038050329803633ac4a3370d65f06199fd2b127eb28
