@@ -269,6 +269,25 @@
       }
     },
     {
+      "name": "apphostregistrationverifier.exe",
+      "sha256": "08b617ff5b3b2b87d13ff37c056ce5092f8abafd0c645669529cf08321c0eb4a",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 60
+      },
+      "first_verified": "2027-01-02T00:14:02Z",
+      "last_checked": "2027-01-02T00:14:02Z",
+      "hybrid_analysis": {
+        "verdict": "no specific threat"
+      }
+    },
+    {
       "name": "applemobiledeviceservice.exe",
       "sha256": "59b363272fc262ee0bd3c830d065bd934a0a81a8b03b1922b9f93b60076f7947",
       "sources": [
