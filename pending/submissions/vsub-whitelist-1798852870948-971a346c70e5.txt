@@ -1,0 +1,6 @@
+# AEGIS community submission
+# type: whitelist
+# submission_id: vsub-whitelist-1798852870948-971a346c70e5
+# client_version: unknown
+# evidence: {}
+crashhelper.exe|c2c665c8f6d333e27bf27c8c220a9bdf4ac5b4b915ae7208f83baf64a0031996
