@@ -5734,6 +5734,25 @@
       "last_checked": "2026-09-26T18:06:44Z"
     },
     {
+      "name": "tracerpt.exe",
+      "sha256": "a83fe5ce5f57fafdf5dced6ef3ba8be143b474658d6224adb51c42bfcec77464",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 68
+      },
+      "first_verified": "2027-01-02T09:45:59Z",
+      "last_checked": "2027-01-02T09:45:59Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
       "name": "trustedinstaller.exe",
       "sha256": "e1c6f43bba8ec9b2ac3c92bff610a11a7c35567191345750b8511bef35f5794f",
       "sources": [
@@ -6498,6 +6517,25 @@
       },
       "first_verified": "2026-12-30T21:59:06Z",
       "last_checked": "2026-12-30T21:59:06Z",
+      "hybrid_analysis": {
+        "verdict": "no verdict"
+      }
+    },
+    {
+      "name": "wpr.exe",
+      "sha256": "df20e980b089703d9f951cc8ae2cd806b5f4807cdbe9d5be0d7bf2efa98ead4f",
+      "sources": [
+        "virustotal",
+        "hybridanalysis",
+        "malwarebazaar"
+      ],
+      "virustotal": {
+        "malicious": 0,
+        "suspicious": 0,
+        "engines": 72
+      },
+      "first_verified": "2027-01-02T09:46:01Z",
+      "last_checked": "2027-01-02T09:46:01Z",
       "hybrid_analysis": {
         "verdict": "no verdict"
       }
